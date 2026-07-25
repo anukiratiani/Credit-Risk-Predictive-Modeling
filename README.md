@@ -27,3 +27,6 @@ Ensure the SouthGermanCredit_all File widget points to your primary dataset path
 Ensure SouthGermanCredit_pred points to your inference dataset path;
 Double-click Test and Score to inspect real-time metric evaluations;
 Double-click Predictions or Data Table to view predicted credit risks for new records.
+
+<img width="1119" height="1060" alt="image" src="https://github.com/user-attachments/assets/d913987d-c136-4601-9216-ab85cbe439bd" />
+
