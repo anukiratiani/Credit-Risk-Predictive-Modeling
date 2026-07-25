@@ -1,4 +1,4 @@
-An end-to-end data mining and machine learning pipeline built using Orange Data Mining (v3). This workflow predicts credit risk (good vs. bad) using applicant financial and demographic data, compares performance across multiple classifiers, and generates predictions on unseen evaluation datasets.
+An end-to-end data mining and machine learning pipeline built using Orange Data Mining (v3). This workflow predicts credit risk (good vs. bad) using applicant financial and demographic data, compares performance across multiple classifiers, and generates predictions on unseen evaluation datasets
 
 # Project Overview
 Understanding credit risk is critical for financial institutions to minimize default rates while maximizing lending opportunities. This workflow processes the South German Credit dataset through data preprocessing, exploratory data analysis (EDA), model training, evaluation, and automated batch scoring.
