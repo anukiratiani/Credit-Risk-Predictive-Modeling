@@ -29,4 +29,7 @@ Double-click Test and Score to inspect real-time metric evaluations;
 Double-click Predictions or Data Table to view predicted credit risks for new records.
 
 <img width="1119" height="1060" alt="image" src="https://github.com/user-attachments/assets/d913987d-c136-4601-9216-ab85cbe439bd" />
+<img width="1555" height="916" alt="image" src="https://github.com/user-attachments/assets/c0efe94e-3b3f-42f7-a6b7-6f22c7abe0c2" />
+<img width="1918" height="1143" alt="image" src="https://github.com/user-attachments/assets/50ac7c38-928d-43f2-b947-c1b0520ab2c5" />
+
 
